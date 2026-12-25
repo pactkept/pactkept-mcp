@@ -49,6 +49,7 @@ Answers are signed and can be checked offline against the published keys at http
 
 ## More
 
+- Ready-to-paste setup for Claude (Messages API), OpenAI Agents SDK, LangChain, Vercel AI SDK and Claude Code: https://pactkept.com/connect.html
 - For agents: https://pactkept.com/agents.html
 - Developers: https://pactkept.com/developers.html
 - Full reference: https://pactkept.com/llms-full.txt
