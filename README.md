@@ -1,5 +1,7 @@
 # PactKept MCP server
 
+[![Listed in Awesome MCP Servers](https://sagargupta.online/awesome-mcp-servers/badge.svg)](https://github.com/Sagargupta16/awesome-mcp-servers)
+
 Check a US business before your agent pays it. PactKept is a hosted, remote MCP server (streamable HTTP). It needs no sign-in and no API key. The beta is free. PactKept never holds or moves money.
 
 This repository holds setup docs only. It contains no server code.
