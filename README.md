@@ -1,6 +1,8 @@
 # PactKept MCP server
 
 [![Listed in Awesome MCP Servers](https://sagargupta.online/awesome-mcp-servers/badge.svg)](https://github.com/Sagargupta16/awesome-mcp-servers)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-pactkept-pactkept-mcp-91beae8d/badge.svg)](https://www.tensorblock.co/mcp/servers/github-pactkept-pactkept-mcp-91beae8d)
+
 
 Check a US business before your agent pays it. PactKept is a hosted, remote MCP server (streamable HTTP). It needs no sign-in and no API key. The beta is free. PactKept never holds or moves money.
 
